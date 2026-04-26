@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Catch construction delays weeks earlier with AI-powered progress tracking. Trusted by Skanska, Willmott Dixon, Morgan Sindall and 25+ leading contractors." />
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="googlebot" content="noindex, nofollow" />
+<meta name="referrer" content="no-referrer" />
+<title>Oculo Project Intelligence — Catch Delays Weeks Earlier with AI Progress Tracking</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --green: #C1FF00;
+    --green-dark: #A6DD00;
+    --green-soft: rgba(193, 255, 0, 0.12);
+    --ink: #000012;
+    --ink-2: #0A0A1E;
+    --ink-3: #14142B;
+    --gray-700: #40404E;
+    --gray-500: #6B6B7A;
+    --gray-400: #99999F;
+    --gray-200: #E6E6EB;
+    --gray-100: #F4F4F7;
+    --white: #FFFFFF;
+    --radius: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 24px 60px -20px rgba(0, 0, 18, 0.18);
+    --shadow-lg: 0 40px 80px -24px rgba(0, 0, 18, 0.35);
+    --max: 1200px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 { font-family: 'Space Grotesk', 'Inter', sans-serif; line-height: 1.1; letter-spacing: -0.02em; font-weight: 700; }
+  h1 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); font-weight: 800; }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+  h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+  p { font-size: 1.05rem; color: var(--gray-700); }
+  a { color: inherit; text-decoration: none; }
+
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ===== NAV ===== */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(0, 0, 18, 0.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px; max-width: var(--max); margin: 0 auto;
+  }
+  .logo {
+    display: inline-flex; align-items: center;
+  }
+  .logo img { height: 30px; width: auto; display: block; }
+  footer .logo img { height: 28px; }
+  .nav-cta {
+    background: var(--green); color: var(--ink);
+    padding: 10px 18px; border-radius: 999px;
+    font-weight: 600; font-size: 0.92rem;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(193,255,0,0.35); }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: radial-gradient(1200px 600px at 70% -10%, rgba(193,255,0,0.18), transparent 60%),
+                linear-gradient(180deg, #000012 0%, #07071a 100%);
+    color: var(--white);
+    padding: 72px 0 56px;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--green-soft); color: var(--green);
+    padding: 8px 14px; border-radius: 999px;
+    font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em;
+    border: 1px solid rgba(193,255,0,0.25);
+    margin-bottom: 22px;
+  }
+  .eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px var(--green); }
+  .hero h1 { color: var(--white); margin-bottom: 22px; }
+  .hero h1 .accent { color: var(--green); }
+  .hero p.lead {
+    font-size: 1.18rem; color: rgba(255,255,255,0.78);
+    max-width: 560px; margin-bottom: 32px;
+  }
+  .cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 32px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 26px; border-radius: 999px; font-weight: 600; font-size: 1rem;
+    cursor: pointer; transition: all .18s ease; border: none;
+  }
+  .btn-primary {
+    background: var(--green); color: var(--ink);
+    box-shadow: 0 12px 28px -8px rgba(193,255,0,0.55);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -10px rgba(193,255,0,0.7); }
+  .btn-ghost {
+    background: transparent; color: var(--white);
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.4); }
+
+  .hero-trust {
+    display: flex; align-items: center; gap: 18px;
+    color: rgba(255,255,255,0.65); font-size: 0.9rem;
+  }
+  .hero-trust .avatars { display: flex; }
+  .hero-trust .avatar {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: linear-gradient(135deg, #C1FF00, #6dbb00);
+    border: 2px solid var(--ink); margin-left: -8px;
+    display: grid; place-items: center; font-weight: 700; font-size: 0.78rem; color: var(--ink);
+  }
+  .hero-trust .avatar:first-child { margin-left: 0; }
+  .star { color: var(--green); }
+
+  /* ===== HERO VIDEO CARD ===== */
+  .hero-visual {
+    position: relative;
+    aspect-ratio: 4/3.4;
+    background: #000;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+  .hero-visual video {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-visual .video-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,18,0) 50%, rgba(0,0,18,0.55) 100%);
+    pointer-events: none;
+  }
+  .hero-visual .video-pill {
+    position: absolute; top: 18px; left: 18px;
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(0,0,18,0.6);
+    backdrop-filter: blur(8px);
+    color: var(--green);
+    padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    border: 1px solid rgba(193,255,0,0.25);
+  }
+  .hero-visual .video-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 1.6s ease-in-out infinite; }
+  .hero-visual .video-caption {
+    position: absolute; bottom: 18px; left: 18px; right: 18px;
+    color: rgba(255,255,255,0.92);
+    font-size: 0.92rem; font-weight: 500;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  }
+  .visual-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .visual-title { font-size: 0.9rem; color: rgba(255,255,255,0.7); font-weight: 500; }
+  .live-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--green-soft); color: var(--green);
+    padding: 4px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
+  }
+  .live-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  .stat-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 14px;
+  }
+  .stat-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: var(--radius-sm);
+    padding: 14px;
+  }
+  .stat-card .label { font-size: 0.75rem; color: rgba(255,255,255,0.55); margin-bottom: 6px; }
+  .stat-card .value { font-family: 'Space Grotesk'; font-size: 1.6rem; font-weight: 700; color: var(--white); }
+  .stat-card .value.accent { color: var(--green); }
+  .stat-card .delta { font-size: 0.78rem; margin-top: 4px; color: var(--green); }
+  .stat-card .delta.warn { color: #FF8A4C; }
+
+  .progress-row { margin-top: 8px; }
+  .progress-row .label-row {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.82rem; color: rgba(255,255,255,0.7); margin-bottom: 6px;
+  }
+  .progress-row .label-row .v { color: var(--white); font-weight: 600; }
+  .bar { height: 8px; background: rgba(255,255,255,0.08); border-radius: 99px; overflow: hidden; }
+  .bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--green), #6cda06); border-radius: 99px; }
+  .bar > span.warn { background: linear-gradient(90deg, #FF8A4C, #ff5e2b); }
+
+  .alert-card {
+    margin-top: 16px;
+    background: rgba(255, 138, 76, 0.08);
+    border: 1px solid rgba(255, 138, 76, 0.25);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .alert-card .icon { width: 22px; height: 22px; flex: 0 0 22px; color: #FF8A4C; }
+  .alert-card .copy { color: rgba(255,255,255,0.85); font-size: 0.86rem; }
+  .alert-card .copy strong { color: #FF8A4C; }
+
+  /* ===== LOGO STRIP ===== */
+  .logo-strip {
+    background: var(--ink);
+    padding: 28px 0 56px;
+    color: rgba(255,255,255,0.5);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .logo-strip .label {
+    text-align: center; font-size: 0.82rem; letter-spacing: 0.16em;
+    text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 22px;
+  }
+  .logos {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 28px 36px;
+    align-items: center; justify-items: center;
+  }
+  .logos .client-logo {
+    max-height: 38px;
+    max-width: 100%;
+    width: auto; height: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.65;
+    transition: opacity .2s ease;
+  }
+  .logos .client-logo:hover { opacity: 1; }
+  @media (max-width: 960px) {
+    .logos { grid-template-columns: repeat(4, 1fr); gap: 24px 28px; }
+  }
+  @media (max-width: 560px) {
+    .logos { grid-template-columns: repeat(3, 1fr); gap: 22px 18px; }
+    .logos .client-logo { max-height: 30px; }
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 88px 0; }
+  .section-eyebrow {
+    display: inline-block; font-size: 0.85rem; font-weight: 600;
+    color: var(--gray-700); letter-spacing: 0.06em; text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .section-eyebrow.on-dark { color: var(--green); }
+  .section-head { max-width: 760px; margin: 0 auto 56px; text-align: center; }
+  .section-head h2 { margin-bottom: 14px; }
+  .section-head p { font-size: 1.12rem; color: var(--gray-500); }
+
+  /* ===== PAIN ===== */
+  .pain { background: var(--gray-100); }
+  .pain-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  }
+  .pain-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px;
+    border: 1px solid var(--gray-200);
+  }
+  .pain-card .num {
+    font-family: 'Space Grotesk'; font-size: 2.6rem; font-weight: 700;
+    color: var(--ink); margin-bottom: 6px; letter-spacing: -0.03em;
+  }
+  .pain-card .num .unit { font-size: 1.1rem; color: var(--gray-500); font-weight: 500; margin-left: 4px; }
+  .pain-card h3 { margin-bottom: 10px; font-size: 1.15rem; }
+  .pain-card p { font-size: 0.96rem; color: var(--gray-500); }
+
+  /* ===== HOW IT WORKS ===== */
+  .how-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  .how-card {
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    position: relative;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .how-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: rgba(193,255,0,0.4); }
+  .step-num {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: var(--ink); color: var(--green);
+    display: grid; place-items: center;
+    font-family: 'Space Grotesk'; font-weight: 700; font-size: 1.1rem;
+    margin-bottom: 18px;
+  }
+  .how-card h3 { margin-bottom: 10px; }
+  .how-card p { font-size: 0.98rem; }
+
+  /* ===== FEATURES ===== */
+  .features { background: var(--ink); color: var(--white); }
+  .features .section-head h2 { color: var(--white); }
+  .features .section-head p { color: rgba(255,255,255,0.7); }
+  .features-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+  }
+  .feature-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+    padding: 32px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .feature-card:hover { border-color: rgba(193,255,0,0.4); background: rgba(255,255,255,0.05); }
+  .feature-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    background: var(--green-soft); color: var(--green);
+    display: grid; place-items: center;
+    margin-bottom: 18px;
+  }
+  .feature-card h3 { color: var(--white); margin-bottom: 10px; }
+  .feature-card p { color: rgba(255,255,255,0.7); }
+
+  /* ===== STATS BANNER ===== */
+  .stats-banner {
+    background: var(--green); color: var(--ink);
+    padding: 64px 0;
+  }
+  .stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center;
+  }
+  .stat-big .v {
+    font-family: 'Space Grotesk'; font-size: clamp(2.4rem, 4vw, 3.6rem);
+    font-weight: 700; line-height: 1; letter-spacing: -0.03em;
+  }
+  .stat-big .l { font-size: 0.96rem; color: var(--ink); margin-top: 8px; font-weight: 500; opacity: 0.8; }
+
+  /* ===== TESTIMONIAL — compact ===== */
+  .testimonial-section { background: var(--gray-100); padding: 72px 0; }
+  .testimonial-section .section-head { margin-bottom: 36px; }
+  .testimonial-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  }
+  .testimonial-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    border: 1px solid var(--gray-200);
+    padding: 24px 26px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .testimonial-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: rgba(193,255,0,0.4); }
+  .testimonial-card .quote {
+    font-family: 'Inter';
+    font-size: 0.98rem; line-height: 1.55; color: var(--ink);
+    font-weight: 500;
+    margin-bottom: 18px;
+  }
+  .testimonial-card .quote::before { content: '"'; color: var(--green-dark); font-size: 1.8rem; line-height: 0; margin-right: 3px; vertical-align: -0.18em; font-weight: 700; }
+  .testimonial-card .meta {
+    display: flex; align-items: center; gap: 12px;
+    padding-top: 14px; border-top: 1px solid var(--gray-200);
+  }
+  .testimonial-card .avatar-circle {
+    width: 40px; height: 40px; border-radius: 50%;
+    object-fit: cover; object-position: center top;
+    flex: 0 0 40px;
+    border: 2px solid var(--green);
+  }
+  .testimonial-card .badge {
+    width: 40px; height: 40px; flex: 0 0 40px;
+    background: var(--ink); color: var(--green);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: 'Space Grotesk'; font-weight: 700; font-size: 0.8rem;
+  }
+  .testimonial-card .meta-text .name { font-weight: 700; color: var(--ink); font-size: 0.92rem; line-height: 1.2; }
+  .testimonial-card .meta-text .role { color: var(--gray-500); font-size: 0.82rem; margin-top: 2px; }
+
+  /* ===== MID-PAGE CTA WITH EMBEDDED FORM ===== */
+  .mid-cta {
+    background: var(--white);
+    color: var(--ink);
+    padding: 72px 0 80px;
+    position: relative; overflow: hidden;
+    border-top: 4px solid var(--green);
+  }
+  .mid-cta::before {
+    content: ''; position: absolute;
+    top: -120px; right: -120px;
+    width: 460px; height: 460px;
+    background: radial-gradient(circle, rgba(193,255,0,0.16), transparent 60%);
+    pointer-events: none;
+  }
+  .mid-cta::after {
+    content: ''; position: absolute;
+    bottom: -120px; left: -120px;
+    width: 380px; height: 380px;
+    background: radial-gradient(circle, rgba(0,0,18,0.04), transparent 60%);
+    pointer-events: none;
+  }
+  .mid-cta .eyebrow {
+    background: var(--green-soft);
+    color: var(--ink);
+    border-color: rgba(193,255,0,0.5);
+    margin-bottom: 18px;
+  }
+  .mid-cta .eyebrow .dot { background: var(--ink); box-shadow: 0 0 10px rgba(0,0,18,0.4); }
+  .mid-cta-grid {
+    display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .mid-cta-text h3 {
+    color: var(--ink); font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+    margin-bottom: 14px; letter-spacing: -0.02em;
+    font-family: 'Space Grotesk'; font-weight: 700; line-height: 1.15;
+  }
+  .mid-cta-text h3 .accent {
+    color: var(--ink);
+    background: linear-gradient(180deg, transparent 60%, var(--green) 60%, var(--green) 92%, transparent 92%);
+    padding: 0 4px;
+  }
+  .mid-cta-text p {
+    color: var(--gray-500); font-size: 1.04rem;
+    margin-bottom: 22px;
+  }
+  .mid-cta-bullets { list-style: none; }
+  .mid-cta-bullets li {
+    display: flex; align-items: center; gap: 12px;
+    color: var(--ink); font-size: 0.96rem; font-weight: 500; margin-bottom: 10px;
+  }
+  .mid-cta-bullets svg {
+    flex: 0 0 22px; height: 22px;
+    background: var(--green); color: var(--ink);
+    border-radius: 50%; padding: 4px;
+  }
+
+  .mini-form {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 28px 28px;
+    box-shadow: 0 30px 70px -20px rgba(0,0,18,0.18);
+    border: 1px solid var(--gray-200);
+  }
+  .mini-form .mini-form-title {
+    font-family: 'Space Grotesk'; font-weight: 700;
+    color: var(--ink); font-size: 1.18rem;
+    margin-bottom: 4px; letter-spacing: -0.01em;
+  }
+  .mini-form .mini-form-sub {
+    color: var(--gray-500); font-size: 0.86rem; margin-bottom: 18px;
+  }
+  .mini-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
+  .mini-form .field { display: flex; flex-direction: column; }
+  .mini-form .field.full { grid-column: 1 / -1; }
+  .mini-form label {
+    font-size: 0.78rem; font-weight: 600; color: var(--ink); margin-bottom: 5px;
+  }
+  .mini-form input, .mini-form select {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit; font-size: 0.94rem; color: var(--ink);
+    background: var(--white);
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .mini-form input:focus, .mini-form select:focus {
+    outline: none; border-color: var(--ink);
+    box-shadow: 0 0 0 4px rgba(193,255,0,0.18);
+  }
+  .mini-form .btn-primary {
+    width: 100%; justify-content: center; padding: 13px 24px; margin-top: 6px;
+    font-size: 0.96rem;
+  }
+  .mini-form .form-fine { text-align: center; font-size: 0.76rem; color: var(--gray-400); margin-top: 10px; }
+
+  @media (max-width: 960px) {
+    .mid-cta-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+  @media (max-width: 560px) {
+    .mini-form .form-row { grid-template-columns: 1fr; }
+    .mini-form { padding: 22px; }
+  }
+  @media (max-width: 560px) {
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .testimonial-card { padding: 22px; }
+  }
+
+  /* ===== COMPARISON ===== */
+  .compare-table {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--gray-200);
+    max-width: 920px; margin: 0 auto;
+  }
+  .compare-row {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .compare-row:last-child { border-bottom: none; }
+  .compare-row > div { padding: 20px 24px; display: flex; align-items: center; }
+  .compare-row.head { background: var(--ink); color: var(--white); }
+  .compare-row.head .col-oculo { background: var(--green); color: var(--ink); font-weight: 700; }
+  .compare-row .col-oculo { background: var(--green-soft); color: var(--ink); font-weight: 600; }
+  .compare-row .col-feature { font-weight: 600; color: var(--ink); }
+  .compare-row .col-other { color: var(--gray-500); }
+  .check { color: var(--green-dark); margin-right: 8px; font-weight: 700; }
+  .x { color: #d04f3a; margin-right: 8px; font-weight: 700; }
+
+  /* ===== FAQ ===== */
+  .faq-wrap { max-width: 820px; margin: 0 auto; }
+  .faq-item {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .faq-item summary {
+    padding: 22px 24px;
+    font-family: 'Space Grotesk'; font-weight: 600; font-size: 1.08rem;
+    color: var(--ink); cursor: pointer;
+    display: flex; justify-content: space-between; align-items: center;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+'; color: var(--green-dark); font-size: 1.6rem; font-weight: 400;
+    transition: transform .2s ease;
+  }
+  .faq-item[open] summary::after { content: '−'; }
+  .faq-item .faq-body {
+    padding: 0 24px 22px;
+    color: var(--gray-500);
+  }
+
+  /* ===== CTA / FORM ===== */
+  .cta {
+    background: linear-gradient(135deg, var(--ink) 0%, #14143a 100%);
+    color: var(--white);
+    position: relative; overflow: hidden;
+  }
+  .cta::before {
+    content: ''; position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(193,255,0,0.18), transparent 60%);
+    pointer-events: none;
+  }
+  .cta-grid {
+    display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .cta h2 { color: var(--white); margin-bottom: 18px; }
+  .cta h2 .accent { color: var(--green); }
+  .cta p.lead { color: rgba(255,255,255,0.78); font-size: 1.1rem; margin-bottom: 28px; }
+  .cta-bullets { list-style: none; margin-bottom: 28px; }
+  .cta-bullets li {
+    display: flex; align-items: flex-start; gap: 12px;
+    color: rgba(255,255,255,0.85); font-size: 1rem; margin-bottom: 12px;
+  }
+  .cta-bullets svg { flex: 0 0 22px; color: var(--green); margin-top: 2px; }
+
+  .form-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--shadow-lg);
+  }
+  .form-card h3 {
+    color: var(--ink); margin-bottom: 6px;
+    font-size: 1.5rem;
+  }
+  .form-card .form-sub {
+    color: var(--gray-500); font-size: 0.96rem; margin-bottom: 24px;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  .field { display: flex; flex-direction: column; }
+  .field.full { grid-column: 1 / -1; }
+  .field label {
+    font-size: 0.82rem; font-weight: 600; color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    font-family: inherit; font-size: 0.96rem; color: var(--ink);
+    transition: border-color .15s ease, box-shadow .15s ease;
+    background: var(--white);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none; border-color: var(--ink);
+    box-shadow: 0 0 0 4px rgba(193,255,0,0.18);
+  }
+  .form-card .btn-primary {
+    width: 100%; justify-content: center; margin-top: 8px; padding: 16px 24px;
+  }
+  .form-fine {
+    text-align: center; font-size: 0.82rem; color: var(--gray-400); margin-top: 14px;
+  }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--ink); color: rgba(255,255,255,0.6);
+    padding: 48px 0 32px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-inner {
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+    text-align: center;
+  }
+  .footer-inner .links { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+  .footer-inner .links a:hover { color: var(--green); }
+  .footer-inner .copy { font-size: 0.86rem; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 960px) {
+    .hero-grid, .cta-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero { padding: 48px 0 40px; }
+    .pain-grid, .how-grid, .features-grid, .stats-grid, .testimonial-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+    section { padding: 64px 0; }
+    .compare-row { grid-template-columns: 1.4fr 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .container { padding: 0 18px; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .compare-row { grid-template-columns: 1fr; }
+    .compare-row > div { padding: 12px 16px; }
+    .compare-row.head { display: none; }
+    .compare-row .col-feature { font-weight: 700; padding-top: 18px; }
+    .compare-row .col-oculo::before { content: 'Oculo: '; font-weight: 700; }
+    .compare-row .col-other::before { content: 'Manual / Spreadsheets: '; font-weight: 700; color: var(--ink); }
+    .form-card { padding: 24px; }
+    .nav-cta { padding: 8px 14px; font-size: 0.86rem; }
+    .hero-trust { flex-direction: column; align-items: flex-start; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Oculo">
+      <img src="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6/668350a5cbd74aaaeb435a58_Main%20Logo_Core%20Green.svg" alt="Oculo" />
+    </a>
+    <a href="#book-demo" class="nav-cta">Book a demo →</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Project Intelligence for Construction</span>
+        <h1>Catch site delays <span class="accent">5 weeks earlier</span> — before they cost you the job.</h1>
+        <p class="lead">
+          Replace gut feel and conflict with AI-verified progress, evidence-backed reporting, and an honest forecast of what it will take to stay on schedule. Trusted by enterprise contractors on £20M+ projects.
+        </p>
+        <div class="cta-row">
+          <a href="#book-demo" class="btn btn-primary">Book your demo →</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <div class="avatar">SK</div>
+            <div class="avatar">WD</div>
+            <div class="avatar">MS</div>
+            <div class="avatar">+25</div>
+          </div>
+          <div>
+            <div><span class="star">★★★★★</span> Trusted by Skanska, Willmott Dixon,</div>
+            <div>Morgan Sindall and 25+ leading contractors</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero product video -->
+      <div class="hero-visual">
+        <video
+          autoplay loop muted playsinline preload="auto"
+          poster="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6%2F6973472df7cd660f87243241_Sequence%2001_18_poster.0000000.jpg">
+          <source src="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6%2F6973472df7cd660f87243241_Sequence%2001_18_webm.webm" type="video/webm" />
+          <source src="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6%2F6973472df7cd660f87243241_Sequence%2001_18_mp4.mp4" type="video/mp4" />
+        </video>
+        <div class="video-overlay"></div>
+        <span class="video-pill"><span class="dot"></span> Oculo in action</span>
+        <div class="video-caption">Passive 360° capture · AI-mapped progress · live on real sites</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== LOGO STRIP + MID-CTA ===================== -->
+<section class="logo-strip" style="padding-top: 28px; padding-bottom: 64px;">
+  <div class="container">
+    <div class="label">Trusted by leading contractors worldwide</div>
+    <div class="logos">
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/66835c0af623b4029c55d59d_Skanska.webp" alt="Skanska" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/66835cab017686abbda8991e_Willmott%20Dixon.webp" alt="Willmott Dixon" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/668358e2f56aec19344a9e36_Morgan%20Sindall%20Construction.webp" alt="Morgan Sindall Construction" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/668358848b8d88258cf60fbb_McLaren.webp" alt="McLaren" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/6683e99afa56c7e3a42ca3f7_Lovell-Partnerships.webp" alt="Lovell Partnerships" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/66835c8af56aec19344d49dd_United%20Living.webp" alt="United Living" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/68ef53ea3a6887b79d544f91_Tilbury%20douglas%20white.png" alt="Tilbury Douglas" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/66835bde36f70b66bece2528_Regal%20London.webp" alt="Regal London" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/66835ca11db54ffc01e873a0_Walter%20Lilly.webp" alt="Walter Lilly" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/668f8eef664315feab6eb8b0_Southern-Housing-Group.webp" alt="Southern Housing Group" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/668f5f302232881730bfd9dc_Ant-Yapi.webp" alt="Ant Yapi" loading="lazy" />
+      <img class="client-logo" src="https://cdn.prod.website-files.com/666be9fc24787bf6c19f8254/6683e8d765b55701fd8b5879_Grycon.webp" alt="Grycon" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- Mid-page CTA with embedded form (primary conversion zone) -->
+<section class="mid-cta" id="book-demo">
+  <div class="container">
+    <div class="mid-cta-grid">
+      <div class="mid-cta-text">
+        <span class="eyebrow"><span class="dot"></span> Book your demo</span>
+        <h3>See your <span class="accent">recovery gap</span> on a real project — in 30 minutes.</h3>
+        <p>We'll model Oculo against your highest-risk active project and show you the delays you can't see today.</p>
+        <ul class="mid-cta-bullets">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> 30-minute working demo on your project type</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> Recovery gap modelled to your contract</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><polyline points="20 6 9 17 4 12"/></svg> No commitment — written summary included</li>
+        </ul>
+      </div>
+
+      <form class="mini-form" name="oculo-demo-mid" method="POST" action="#"
+            onsubmit="event.preventDefault(); document.getElementById('mini-thanks').style.display='block'; this.style.display='none';">
+        <div class="mini-form-title">Book your demo</div>
+        <div class="mini-form-sub">We'll be in touch within one business day.</div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="mini-firstName">First name</label>
+            <input type="text" id="mini-firstName" name="firstName" required autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="mini-lastName">Last name</label>
+            <input type="text" id="mini-lastName" name="lastName" required autocomplete="family-name" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="mini-email">Work email</label>
+            <input type="email" id="mini-email" name="email" required autocomplete="email" placeholder="you@yourcompany.com" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="mini-company">Company</label>
+            <input type="text" id="mini-company" name="company" required autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="mini-role">Job title</label>
+            <input type="text" id="mini-role" name="role" required placeholder="e.g. Ops Director" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Book my demo →</button>
+        <div class="form-fine">By submitting you agree to our privacy policy.</div>
+      </form>
+
+      <div id="mini-thanks" style="display:none; background: var(--white); border-radius: 16px; padding: 36px 28px; text-align: center; box-shadow: var(--shadow);">
+        <div style="width: 56px; height: 56px; background: var(--green); border-radius: 50%; margin: 0 auto 14px; display: grid; place-items: center;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#000012" stroke-width="3" width="28" height="28"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div style="font-family: 'Space Grotesk'; font-weight: 700; font-size: 1.2rem; color: var(--ink); margin-bottom: 8px;">Thanks — request received.</div>
+        <div style="color: var(--gray-500); font-size: 0.94rem;">A member of the Oculo team will be in touch within one business day.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PAIN ===================== -->
+<section class="pain">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">The hidden cost of late-stage surprises</span>
+      <h2>Most delays are spotted at week 8. By then, the cost is already locked in.</h2>
+      <p>When progress reports rely on memory, photos, and gut feel, the real picture only surfaces when it's too late to recover. Here's what that costs:</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="num">£250k<span class="unit">+</span></div>
+        <h3>Average liquidated damages exposure</h3>
+        <p>Per month of delay on a typical mid-market residential or commercial project — and that's before subcontractor claims pile on.</p>
+      </div>
+      <div class="pain-card">
+        <div class="num">5<span class="unit">weeks</span></div>
+        <h3>Average detection lag on programme slip</h3>
+        <p>Most delays are visible in site reality 3–5 weeks before they appear in your weekly report. By then, recovery is twice as expensive.</p>
+      </div>
+      <div class="pain-card">
+        <div class="num">8–12<span class="unit">%</span></div>
+        <h3>Subcontractor overpayment risk</h3>
+        <p>When valuation relies on self-reported progress without verifiable evidence, money goes out the door against work that isn't actually done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">How Oculo works</span>
+      <h2>From site walk to verified progress in three steps.</h2>
+      <p>No drones. No BIM dependency. No new process for your site teams. Just continuous reality capture and AI doing the heavy analysis.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="step-num">01</div>
+        <h3>Capture the site, passively</h3>
+        <p>A simple 360° camera walk-through during routine site visits. No interruption to your crews — just continuous capture as your team moves through the building.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">02</div>
+        <h3>AI maps progress automatically</h3>
+        <p>Our AI compares site reality against your programme — element by element, floor by floor — at <strong>95% accuracy</strong>. No manual photo logging. No spreadsheet reconciliation.</p>
+      </div>
+      <div class="how-card">
+        <div class="step-num">03</div>
+        <h3>Forecast the recovery gap</h3>
+        <p>See exactly which activities are slipping, what it will take to get back on programme, and where to deploy crews and materials. Catch slippage at week 3 — not week 8.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow on-dark">What's inside Project Intelligence</span>
+      <h2>Built for the complexity of multi-unit and large-scale projects.</h2>
+      <p>Designed for Operations Directors and Construction Directors who carry the commercial risk — not just the project plan.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Passive 360° reality capture</h3>
+        <p>Continuous capture without stopping work, floor by floor — unlike competitors that require teams to stop and document each section.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
+        <h3>AI-powered auto progress mapping</h3>
+        <p>Element-level progress tracking at 95% AI accuracy. See what's actually built — not what was reported as built.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+        <h3>Predictive bottleneck detection</h3>
+        <p>See delays before they hit the critical path. Prioritise crews, materials and subcontractors where they actually move the schedule.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13l2 2 4-4"/></svg></div>
+        <h3>Audit-ready evidence trail</h3>
+        <p>Time-stamped visual evidence supports valuations, defends against disputes, and meets Building Safety Act / golden thread requirements out of the box.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATS BANNER ===================== -->
+<section class="stats-banner">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-big"><div class="v">95%</div><div class="l">AI accuracy on progress assessment</div></div>
+      <div class="stat-big"><div class="v">5 weeks</div><div class="l">earlier delay detection vs. manual</div></div>
+      <div class="stat-big"><div class="v">25+</div><div class="l">leading contractors trust Oculo</div></div>
+      <div class="stat-big"><div class="v">£20M+</div><div class="l">project size, multi-unit specialty</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS — real, from customers ===================== -->
+<section class="testimonial-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">In their own words</span>
+      <h2>What construction leaders say about Oculo.</h2>
+    </div>
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card">
+        <div class="quote">I feel listened to. It's been a two-way street. We are making changes and developing the system together — not only for the better of us, but for the whole industry.</div>
+        <div class="meta">
+          <div class="badge">CW</div>
+          <div class="meta-text">
+            <div class="name">Chris Wallace</div>
+            <div class="role">Construction Director, Lovell Partnerships</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote">I can see, and demonstrate, exactly what had been done when. Once everybody knows what the tool can do, the whole mindset shifts to become more collaborative and transparent.</div>
+        <div class="meta">
+          <img class="avatar-circle" src="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6/6673a0fc6d623495052c08b9_Dave-Meldrum-Meldrum-Group-scaled.webp" alt="Dave Meldrum" loading="lazy" />
+          <div class="meta-text">
+            <div class="name">Dave Meldrum</div>
+            <div class="role">CEO, Meldrum Group</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote">Having Oculo's 360° visuals is a massive benefit to us as a business. When issues arise we want to be 100% sure that we've done everything right — and your system underpins that.</div>
+        <div class="meta">
+          <div class="badge">WD</div>
+          <div class="meta-text">
+            <div class="name">Senior Operations Manager</div>
+            <div class="role">Willmott Dixon</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="quote">Oculo provides a solution that's easy to use. They are harnessing digital technologies incredibly well into a sector that's typically fairly basic in its use of digital platforms. They don't overcomplicate — simple to set up and use.</div>
+        <div class="meta">
+          <div class="badge">OB</div>
+          <div class="meta-text">
+            <div class="name">Senior Project Manager</div>
+            <div class="role">Overbury</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPARISON ===================== -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Why Oculo, not the spreadsheet</span>
+      <h2>Replaces hours of manual reporting with verified progress.</h2>
+    </div>
+    <div class="compare-table">
+      <div class="compare-row head">
+        <div class="col-feature">Capability</div>
+        <div class="col-other">Manual / spreadsheets</div>
+        <div class="col-oculo">Oculo</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Time to detect delay</div>
+        <div class="col-other"><span class="x">✕</span> 6–8 weeks</div>
+        <div class="col-oculo"><span class="check">✓</span> 1–3 weeks</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Progress data source</div>
+        <div class="col-other"><span class="x">✕</span> Self-reported, subjective</div>
+        <div class="col-oculo"><span class="check">✓</span> AI-verified visual evidence</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Subcontractor valuation backup</div>
+        <div class="col-other"><span class="x">✕</span> Photos in folders</div>
+        <div class="col-oculo"><span class="check">✓</span> Time-stamped audit trail</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Multi-unit complexity</div>
+        <div class="col-other"><span class="x">✕</span> Spreadsheet sprawl</div>
+        <div class="col-oculo"><span class="check">✓</span> Portfolio-level oversight</div>
+      </div>
+      <div class="compare-row">
+        <div class="col-feature">Building Safety Act compliance</div>
+        <div class="col-other"><span class="x">✕</span> Manual collation</div>
+        <div class="col-oculo"><span class="check">✓</span> Golden thread, ready-built</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section style="background: var(--gray-100);">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-eyebrow">Common questions</span>
+      <h2>Everything Operations Directors want to know first.</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq-item" open>
+        <summary>How quickly can we see Oculo on a live project?</summary>
+        <div class="faq-body">Most clients are live within 2–4 weeks. We start with one project to prove value — typically a multi-unit residential, hospital, hotel or school build with active commercial pressure — then scale across the portfolio.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do we need drones, BIM, or a specialist team?</summary>
+        <div class="faq-body">No. Oculo uses simple 360° cameras during routine site walks. There's no BIM dependency, no specialist capture team needed, and your existing site managers can be productive in their first week.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How accurate is the AI progress tracking really?</summary>
+        <div class="faq-body">95% accuracy at the element level. Every progress reading is backed by visual evidence you can audit — so if there's ever a question, the verification is one click away.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How does Oculo compare to OpenSpace, Buildots and Disperse?</summary>
+        <div class="faq-body">Oculo is built specifically for multi-unit coordination complexity (residential, hotels, healthcare). We capture continuously without stop/start workflows, run AI progress tracking (not just visualisation), and don't require BIM — making us faster to deploy and more cost-effective.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What's the typical ROI?</summary>
+        <div class="faq-body">Customers typically see ROI on the first project — through a combination of avoided liquidated damages, defended subcontractor valuations, and recovered programme weeks. We'll model your specific case in the demo.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How does pricing work?</summary>
+        <div class="faq-body">Enterprise SaaS, scoped per project or portfolio with annual contracts. We'll provide a tailored quote based on portfolio size, project type and capture frequency on the demo call.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BOTTOM CTA / FULL FORM ===================== -->
+<section class="cta" id="book-demo-full">
+  <div class="container">
+    <div class="cta-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Book your demo</span>
+        <h2>See your <span class="accent">recovery gap</span> on a real project — in 30 minutes.</h2>
+        <p class="lead">
+          We'll walk through your highest-risk active project, show how Oculo would surface the delays you can't see today, and quantify the recovery gap in pounds and weeks.
+        </p>
+        <ul class="cta-bullets">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> 30-minute working demo on your project type</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> Recovery gap modelled against your typical contract</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> Pilot scope and pricing tailored to your portfolio</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg> No commitment — you'll leave with a written summary</li>
+        </ul>
+      </div>
+
+      <!-- Embedded form -->
+      <form class="form-card" name="oculo-demo-request" method="POST" action="#" onsubmit="event.preventDefault(); document.getElementById('form-thanks').style.display='block'; this.style.display='none';">
+        <h3>Book your demo</h3>
+        <p class="form-sub">We'll get back to you within one business day.</p>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" name="firstName" required autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" name="lastName" required autocomplete="family-name" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@yourcompany.com" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" required autocomplete="organization" />
+          </div>
+          <div class="field">
+            <label for="role">Job title</label>
+            <input type="text" id="role" name="role" required autocomplete="organization-title" placeholder="e.g. Operations Director" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="projectType">Primary project type</label>
+            <select id="projectType" name="projectType" required>
+              <option value="">Select…</option>
+              <option>Multi-unit residential</option>
+              <option>Student accommodation</option>
+              <option>Hospitals / healthcare</option>
+              <option>Hotels / hospitality</option>
+              <option>Schools / education</option>
+              <option>Commercial / mixed-use</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field full">
+            <label for="message">Tell us about your biggest current challenge (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="e.g. Programme slippage on a £40M residential block…"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Book my demo →</button>
+        <div class="form-fine">By submitting you agree to our privacy policy. We never share your data.</div>
+      </form>
+
+      <div id="form-thanks" style="display:none; grid-column: 2 / 3; background: var(--white); border-radius: 20px; padding: 48px 36px; text-align: center; box-shadow: var(--shadow-lg);">
+        <div style="width: 64px; height: 64px; background: var(--green); border-radius: 50%; margin: 0 auto 18px; display: grid; place-items: center;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#000012" stroke-width="3" width="32" height="32"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h3 style="color: var(--ink); margin-bottom: 10px;">Thanks — request received.</h3>
+        <p>A member of the Oculo team will be in touch within one business day to schedule your demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#" class="logo" aria-label="Oculo">
+        <img src="https://cdn.prod.website-files.com/65f463a59ccdfd912c02dcf6/668350a5cbd74aaaeb435a58_Main%20Logo_Core%20Green.svg" alt="Oculo" />
+      </a>
+      <div class="links">
+        <a href="https://www.oculo.ai/en-us/solutions/project-intelligence">Project Intelligence</a>
+        <a href="https://www.oculo.ai/en-us/solutions/reality-capture">Reality Capture</a>
+        <a href="https://www.oculo.ai/en-us/case-studies">Case Studies</a>
+        <a href="https://help.oculo.ai">Knowledge Base</a>
+        <a href="mailto:help@oculo.ai">Contact</a>
+      </div>
+      <div class="copy">© 2026 Oculo Technologies Ltd. Step into a world of insight.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
